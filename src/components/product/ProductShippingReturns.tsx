@@ -28,7 +28,7 @@ export function ProductShippingReturns({ className }: ProductShippingReturnsProp
           id="pdp-shipping-heading"
           eyebrow="Delivery & care"
           title="Shipping, returns & support"
-          description="Official policy pages carry the full detail — we don’t invent delivery windows here."
+          description="Official policy pages carry the full detail."
         />
 
         <ul className="mt-10 grid gap-6 tablet:mt-12 tablet:grid-cols-2">
@@ -59,14 +59,12 @@ export function ProductShippingReturns({ className }: ProductShippingReturnsProp
         </ul>
 
         <p className="mt-10 text-caption text-foreground-muted">
-          Based in {FOOTER_CONTACT.address} ·{" "}
           <a
             href={mailtoHref(FOOTER_CONTACT.email)}
             className="transition-colors hover:text-power-pink"
           >
             {FOOTER_CONTACT.email}
-          </a>{" "}
-          · {FOOTER_CONTACT.phone}
+          </a>
         </p>
       </Container>
     </Section>

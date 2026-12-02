@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useCallback, useEffect, useState } from "react";
 import {
   AccountButton,
@@ -92,6 +93,20 @@ export function Header({
               className="laptop:hidden"
             />
             <Logo inverse={isTransparent} priority />
+            {/* Brand favicon mark — desktop header, immediately right of the SCYN logo */}
+            <span
+              className="ml-1 hidden h-8 w-8 shrink-0 overflow-hidden rounded-[0.35rem] border border-border-subtle shadow-elev1 laptop:inline-block"
+              aria-hidden="true"
+            >
+              <Image
+                src="/media/brand/scyn-icon-bg.png"
+                alt=""
+                width={32}
+                height={32}
+                priority
+                className="h-full w-full object-cover"
+              />
+            </span>
           </div>
 
           <TabletNav className="justify-self-center" />

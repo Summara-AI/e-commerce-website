@@ -128,14 +128,7 @@ function OrderCard({ order }: { order: CustomerOrder }) {
           value={order.paymentMethod ?? order.financialStatus}
         />
         <MetaRow label="Fulfillment" value={order.fulfillmentStatus} />
-        {order.estimatedDelivery ? (
-          <MetaRow
-            label={ACCOUNT_COPY.estimatedDeliveryLabel}
-            value={formatDate(order.estimatedDelivery)}
-          />
-        ) : (
-          <MetaRow label="Tracking" value={order.trackingNumber ?? "—"} />
-        )}
+        <MetaRow label="Tracking" value={order.trackingNumber ?? "—"} />
       </dl>
 
       <div className="mt-5 flex items-center gap-3">

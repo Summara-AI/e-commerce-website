@@ -203,10 +203,4 @@ export const DEFAULT_ANNOUNCEMENTS: Announcement[] = [
     href: "/pages/authenticity",
     linkLabel: "Our promise",
   },
-  {
-    id: "support",
-    message: "Need help choosing? WhatsApp our skincare team",
-    href: "https://wa.me/923277560880",
-    linkLabel: "Message us",
-  },
 ];

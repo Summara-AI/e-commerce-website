@@ -124,7 +124,7 @@ export const CART_PAGE_COPY = {
   progressRemaining: (formatted: string) =>
     `${formatted} away from free shipping eligibility`,
   progressUnlocked: "Free shipping eligibility reached for this order",
-  supportLine: `Need help? WhatsApp or email ${FOOTER_CONTACT.email}`,
+  supportLine: `Need help? Email ${FOOTER_CONTACT.email}`,
 } as const;
 
 export const CART_PAGE_TRUST = [
@@ -143,13 +143,13 @@ export const CART_PAGE_TRUST = [
   {
     id: "support",
     title: "Customer support",
-    description: "WhatsApp & email when you need guidance",
+    description: "Email when you need guidance",
     icon: "headphones" as const,
   },
   {
     id: "shipping",
     title: "Verified shipping information",
-    description: "Ships from Lahore — full details on our Shipping page",
+    description: "Full details on our Shipping page",
     icon: "package" as const,
   },
 ] as const;

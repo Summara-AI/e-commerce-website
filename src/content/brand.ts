@@ -49,8 +49,7 @@ export const WHY_CHOOSE = {
     {
       id: "support",
       title: "Customer-first guidance",
-      description:
-        "WhatsApp and email support when you need help choosing — Mon–Sat with Sunday hours too.",
+      description: "Email support when you need help choosing.",
       icon: "heart" as const,
     },
   ],

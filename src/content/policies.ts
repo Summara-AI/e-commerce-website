@@ -21,21 +21,21 @@ export type PolicyDocument = {
   contactPrompt: string;
 };
 
-const CONTACT_LINE = `Email ${FOOTER_CONTACT.email} or WhatsApp ${FOOTER_CONTACT.phone}. Hours: ${FOOTER_CONTACT.hours}.`;
+const CONTACT_LINE = `Email ${FOOTER_CONTACT.email}.`;
 
 export const SHIPPING_POLICY: PolicyDocument = {
   eyebrow: "Policies",
   title: "Shipping Policy",
   description:
-    "How orders leave Lahore and how to follow fulfilment updates. Timelines and carrier details sync from Shopify shipping settings when live.",
+    "How orders are dispatched and how to follow fulfilment updates. Coverage and carrier details sync from Shopify shipping settings when live.",
   lastUpdatedNote:
-    "Structural guidance for the storefront. Exact rates, regions, and delivery windows are managed in Shopify and will appear here when connected — we do not invent SLAs.",
+    "Structural guidance for the storefront. Exact rates and regions are managed in Shopify and will appear here when connected — we do not invent SLAs.",
   sections: [
     {
       id: "overview",
       title: "Overview",
       paragraphs: [
-        "SCYN ships authentic Korean skincare from Lahore, Pakistan.",
+        "SCYN ships authentic Korean skincare to the destinations offered at checkout.",
         "Shipping coverage, methods, and any fees are determined by the rates configured in Shopify at checkout. This page outlines the framework — not unpublished promises.",
       ],
     },
@@ -43,7 +43,7 @@ export const SHIPPING_POLICY: PolicyDocument = {
       id: "origin",
       title: "Fulfilment origin",
       paragraphs: [
-        `Orders are prepared from our operations in Lahore. Business address: ${FOOTER_CONTACT.address}.`,
+        "Orders are prepared and fulfilled through our storefront.",
         "Once your order is confirmed and fulfilled, tracking details (when available) can be followed from the Track Order page or your customer account.",
       ],
     },
@@ -88,7 +88,7 @@ export const RETURNS_POLICY: PolicyDocument = {
       title: "Overview",
       paragraphs: [
         "We want you to feel confident shopping authentic Korean skincare. Before you buy, please read this page and reach out if anything is unclear.",
-        "Official eligibility, timeframes, and refund methods will be maintained in Shopify policy settings and customer notifications.",
+        "Official eligibility and refund methods will be maintained in Shopify policy settings and customer notifications.",
       ],
     },
     {
@@ -96,14 +96,14 @@ export const RETURNS_POLICY: PolicyDocument = {
       title: "Before you buy",
       paragraphs: [
         "Review product details carefully — including size, shade (if applicable), and ingredients — so your selection fits your skin goals.",
-        "Our team can help with product guidance via email or WhatsApp during support hours.",
+        "Our team can help with product guidance via email.",
       ],
     },
     {
       id: "how-to-request",
       title: "How to request a return or refund",
       paragraphs: [
-        `Contact us at ${FOOTER_CONTACT.email} or WhatsApp ${FOOTER_CONTACT.phone} with your order number, item details, and reason for the request.`,
+        `Contact us at ${FOOTER_CONTACT.email} with your order number, item details, and reason for the request.`,
         "Do not discard packaging or return shipments until you receive written instructions from support. Unauthorised returns may not be accepted.",
       ],
     },
@@ -119,7 +119,7 @@ export const RETURNS_POLICY: PolicyDocument = {
       id: "refunds",
       title: "Refunds",
       paragraphs: [
-        "Approved refunds are processed back to the original payment method through Shopify Payments or your configured gateway — timing depends on your bank or wallet.",
+        "Approved refunds are processed back to the original payment method through Shopify Payments or your configured gateway.",
         "You will receive confirmation by email when a refund is issued.",
       ],
     },
@@ -145,7 +145,7 @@ export const PRIVACY_POLICY: PolicyDocument = {
       title: "Who we are",
       paragraphs: [
         "SCYN (“we”, “us”) operates this storefront to offer authentic Korean skincare in Pakistan.",
-        `Contact for privacy requests: ${FOOTER_CONTACT.email}. Address: ${FOOTER_CONTACT.address}.`,
+        `Contact for privacy requests: ${FOOTER_CONTACT.email}.`,
       ],
     },
     {
@@ -259,7 +259,6 @@ export const TERMS_OF_SERVICE: PolicyDocument = {
       title: "Contact",
       paragraphs: [
         CONTACT_LINE,
-        `Business location: ${FOOTER_CONTACT.address}.`,
       ],
     },
   ],

@@ -261,7 +261,6 @@ export function CheckoutFlow() {
                   <ReviewStep
                     shipping={shipping}
                     deliveryTitle={delivery.title}
-                    deliveryEta={delivery.eta}
                     deliveryPrice={
                       shippingCost === 0
                         ? "Free"
@@ -604,9 +603,6 @@ function DeliveryStep({
                 <p className="text-sm font-light text-foreground-secondary">
                   {option.description}
                 </p>
-                <p className="text-caption text-foreground-muted">
-                  Est. arrival · {option.eta}
-                </p>
                 {freeLocked ? (
                   <p className="text-caption text-power-pink">
                     Available when bag reaches Rs.5,000
@@ -694,7 +690,6 @@ function PaymentStep({
 function ReviewStep({
   shipping,
   deliveryTitle,
-  deliveryEta,
   deliveryPrice,
   paymentTitle,
   lines,
@@ -704,7 +699,6 @@ function ReviewStep({
 }: {
   shipping: CheckoutShippingForm;
   deliveryTitle: string;
-  deliveryEta: string;
   deliveryPrice: string;
   paymentTitle: string;
   lines: ReturnType<typeof useCart>["lines"];
@@ -766,7 +760,6 @@ function ReviewStep({
             <p className="mt-2 text-sm text-foreground-secondary">
               {deliveryTitle} · {deliveryPrice}
             </p>
-            <p className="mt-1 text-caption text-foreground-muted">{deliveryEta}</p>
           </div>
           <div className="rounded-card border border-border-subtle bg-canvas/80 p-5">
             <h3 className="text-sm font-medium text-foreground">Payment</h3>

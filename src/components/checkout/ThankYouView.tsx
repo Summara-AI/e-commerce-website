@@ -84,14 +84,6 @@ export function ThankYouView() {
                   {order.orderNumber}
                 </dd>
               </div>
-              <div>
-                <dt className="text-caption font-medium uppercase tracking-[0.1em] text-foreground-muted">
-                  {THANK_YOU_COPY.etaLabel}
-                </dt>
-                <dd className="mt-1 text-lg font-medium text-foreground">
-                  {order.delivery.eta}
-                </dd>
-              </div>
             </dl>
           ) : null}
 

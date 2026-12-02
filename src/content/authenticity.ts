@@ -41,7 +41,7 @@ export const AUTHENTICITY_PAGE = {
     {
       id: "trust",
       title: "Customer trust",
-      body: `Guidance is always available via ${FOOTER_CONTACT.email} or WhatsApp ${FOOTER_CONTACT.phone}. Hours: ${FOOTER_CONTACT.hours}.`,
+      body: `Guidance is always available via ${FOOTER_CONTACT.email}.`,
     },
   ],
   science: SCIENCE_AUTHENTICITY,

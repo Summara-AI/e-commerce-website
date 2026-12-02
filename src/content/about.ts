@@ -4,7 +4,6 @@
  */
 
 import { BRAND_STORY, SCIENCE_AUTHENTICITY, WHY_CHOOSE } from "@/content/brand";
-import { FOOTER_CONTACT } from "@/lib/site-content";
 
 export const ABOUT_PAGE = {
   eyebrow: "About us",
@@ -49,7 +48,7 @@ export const ABOUT_PAGE = {
       {
         id: "care",
         title: "Customer-first care",
-        body: "WhatsApp and email guidance during published support hours.",
+        body: "Email guidance when you need help choosing.",
       },
       {
         id: "curation",
@@ -123,8 +122,8 @@ export const ABOUT_PAGE = {
       {
         id: "today",
         year: "Today",
-        title: "Guided discovery from Lahore",
-        body: `Operating from ${FOOTER_CONTACT.address} — with WhatsApp and email support when you need help choosing.`,
+        title: "Guided discovery",
+        body: "A focused edit of authentic Korean skincare, with email support when you need help choosing.",
       },
     ],
   },

@@ -23,10 +23,6 @@ export function DeliveryAssurance({ className }: { className?: string }) {
         <Banknote className="h-3.5 w-3.5 text-power-pink" strokeWidth={1.5} aria-hidden="true" />
         Cash on Delivery available
       </li>
-      <li className="inline-flex items-center gap-1.5">
-        <Truck className="h-3.5 w-3.5 text-power-pink" strokeWidth={1.5} aria-hidden="true" />
-        Delivery in 2–4 working days
-      </li>
       {threshold ? (
         <li className="inline-flex items-center gap-1.5">
           <Truck className="h-3.5 w-3.5 text-power-pink" strokeWidth={1.5} aria-hidden="true" />

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Logo } from "@/components/header/Logo";
+import { WhatsAppLink } from "@/components/common/WhatsAppLink";
 import { Container } from "@/components/layout/Container";
 import { Divider } from "@/components/ui/divider";
 import {
@@ -62,28 +63,15 @@ export function Footer({ className }: { className?: string }) {
               thoughtfully curated routines, and calm guidance you can trust.
             </p>
             <div className="space-y-2 text-sm text-foreground">
-              <a
-                href={mailtoHref(FOOTER_CONTACT.email)}
-                className="block transition-colors hover:text-power-pink"
-              >
-                {FOOTER_CONTACT.email}
-              </a>
-              <a
-                href={FOOTER_CONTACT.phoneHref}
-                className="block transition-colors hover:text-power-pink"
-              >
-                {FOOTER_CONTACT.phone}
-              </a>
-              <a
-                href={FOOTER_CONTACT.whatsappHref}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="block transition-colors hover:text-power-pink"
-              >
-                WhatsApp us
-              </a>
-              <p className="pt-1">{FOOTER_CONTACT.address}</p>
-              <p className="text-sm text-foreground">{FOOTER_CONTACT.hours}</p>
+              <div className="flex items-center gap-2">
+                <a
+                  href={mailtoHref(FOOTER_CONTACT.email)}
+                  className="transition-colors hover:text-power-pink"
+                >
+                  {FOOTER_CONTACT.email}
+                </a>
+                <WhatsAppLink className="h-8 w-8" iconSize={16} />
+              </div>
             </div>
             <ul className="flex flex-wrap gap-x-6 gap-y-2">
               {FOOTER_SOCIAL.map((item) => (

@@ -105,9 +105,6 @@ export function CartPageLineItem({
           {inStock ? CART_PAGE_COPY.inStock : CART_PAGE_COPY.soldOut}
         </p>
 
-        <p className="mt-1 text-caption text-foreground-muted">
-          Estimated delivery · 3–5 business days
-        </p>
 
         {line.compareAtPrice ? (
           <p className="mt-2 text-sm text-foreground-secondary">

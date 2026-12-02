@@ -69,7 +69,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     category: "products",
     question: "How do I choose the right products?",
     answer:
-      "Start with your skin concern or a simple routine path in Shop. You can also email or WhatsApp us for calm, customer-first guidance — no pressure.",
+      "Start with your skin concern or a simple routine path in Shop. You can also email us for calm, customer-first guidance — no pressure.",
   },
   {
     id: "routines",
@@ -89,7 +89,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: "order-help",
     category: "orders",
     question: "What if I have a question about an existing order?",
-    answer: `Email ${FOOTER_CONTACT.email} or WhatsApp ${FOOTER_CONTACT.phone} with your order number. Support hours: ${FOOTER_CONTACT.hours}.`,
+    answer: `Email ${FOOTER_CONTACT.email} with your order number.`,
   },
   {
     id: "shipping-where",
@@ -101,7 +101,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: "ship-from",
     category: "shipping",
     question: "Where do you ship from?",
-    answer: `Orders ship from Lahore. Our office location is ${FOOTER_CONTACT.address}.`,
+    answer: "Orders ship to the destinations offered at checkout. See our Shipping page for details.",
   },
   {
     id: "returns-where",
@@ -110,22 +110,10 @@ export const FAQ_ITEMS: FaqItem[] = [
     answer: `${PDP_PURCHASE.returnsSummary} The Returns & Refund Policy page holds the official guidance.`,
   },
   {
-    id: "support-hours",
-    category: "account",
-    question: "What are your support hours?",
-    answer: FOOTER_CONTACT.hours,
-  },
-  {
-    id: "location",
-    category: "account",
-    question: "Where does SCYN operate from?",
-    answer: FOOTER_CONTACT.address,
-  },
-  {
     id: "contact-channels",
     category: "account",
     question: "How can I contact you?",
-    answer: `Email ${FOOTER_CONTACT.email}, call or WhatsApp ${FOOTER_CONTACT.phone}, or use the Contact form. Prefer WhatsApp for faster product guidance during support hours.`,
+    answer: `Email ${FOOTER_CONTACT.email} or use the Contact form.`,
   },
   {
     id: "secure-checkout",
@@ -153,6 +141,6 @@ export const FAQ_ITEMS: FaqItem[] = [
     category: "led",
     question: "How should I use an LED device with skincare?",
     answer:
-      "Follow the device maker’s instructions and introduce one change at a time. For product pairings, WhatsApp or email us during support hours — we won’t invent medical claims.",
+      "Follow the device maker’s instructions and introduce one change at a time. For product pairings, email us — we won’t invent medical claims.",
   },
 ];

@@ -20,7 +20,7 @@ export const HOME_TESTIMONIALS: Testimonial[] = [
     id: "ph-1",
     quote:
       "I finally feel confident buying Korean skincare online — the products feel authentic and the routines are easier to understand.",
-    author: "Customer in Lahore",
+    author: "Verified customer",
     rating: 5,
     productTitle: "K-Beauty Starter Kit",
     productHref: "/products/k-beauty-starter-kit",

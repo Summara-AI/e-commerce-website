@@ -132,7 +132,7 @@ export const PDP_PRODUCT_FAQS: PdpFaqItem[] = [
   {
     id: "support",
     question: "How can I get help choosing a product?",
-    answer: `Email ${FOOTER_CONTACT.email} or WhatsApp ${FOOTER_CONTACT.phone}. Support hours: ${FOOTER_CONTACT.hours}.`,
+    answer: `Email ${FOOTER_CONTACT.email} for help choosing a product.`,
   },
   {
     id: "shipping",
@@ -143,11 +143,6 @@ export const PDP_PRODUCT_FAQS: PdpFaqItem[] = [
     id: "returns",
     question: "Where can I read about returns?",
     answer: `${PDP_PURCHASE.returnsSummary} The Returns page holds the official policy.`,
-  },
-  {
-    id: "location",
-    question: "Where does SCYN operate from?",
-    answer: `${FOOTER_CONTACT.address}.`,
   },
 ];
 
@@ -177,9 +172,9 @@ export const PDP_SHIPPING_RETURNS: ShippingReturnsBlock[] = [
   {
     id: "support",
     title: "Customer support",
-    body: `WhatsApp & email guidance · ${FOOTER_CONTACT.hours}`,
-    href: FOOTER_CONTACT.whatsappHref,
-    cta: "Message on WhatsApp",
+    body: "Email guidance when you need it",
+    href: "/pages/contact",
+    cta: "Contact support",
   },
   {
     id: "track",

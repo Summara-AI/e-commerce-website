@@ -20,10 +20,7 @@ export const MAINTENANCE_PAGE = {
   title: "We’ll be right back",
   description:
     "We’re refreshing the storefront to serve you better. Authentic Korean skincare will return shortly.",
-  hoursNote: `Support remains available: ${FOOTER_CONTACT.hours}`,
   email: FOOTER_CONTACT.email,
-  whatsappHref: FOOTER_CONTACT.whatsappHref,
-  whatsappLabel: "Message on WhatsApp",
 } as const;
 
 export const COMING_SOON_PAGE = {

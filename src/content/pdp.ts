@@ -14,8 +14,7 @@ export const PDP_PURCHASE = {
   variantLabel: "Options",
   inStock: "In stock",
   soldOut: "Sold out",
-  shippingSummary:
-    "Ships from Lahore. Review shipping details for timelines and coverage.",
+  shippingSummary: "Review shipping details for coverage.",
   shippingCta: "Shipping information",
   shippingHref: "/pages/shipping",
   returnsSummary: "Read our returns guidance before you buy.",
@@ -37,6 +36,6 @@ export const PDP_TRUST = [
   {
     id: "support",
     title: "Customer support",
-    description: "WhatsApp & email when you need guidance",
+    description: "Email when you need guidance",
   },
 ] as const;

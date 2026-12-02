@@ -441,16 +441,6 @@ function PaymentBlock({ order }: { order: CustomerOrder }) {
             <dd className="min-w-0 shrink break-all text-right font-medium text-foreground">{order.trackingNumber}</dd>
           </div>
         ) : null}
-        {order.estimatedDelivery ? (
-          <div className="flex justify-between gap-4">
-            <dt className="min-w-0 font-light text-foreground-secondary">
-              {ACCOUNT_COPY.estimatedDeliveryLabel}
-            </dt>
-            <dd className="shrink-0 text-right font-medium text-foreground">
-              {formatDate(order.estimatedDelivery)}
-            </dd>
-          </div>
-        ) : null}
       </dl>
     </section>
   );
@@ -512,20 +502,11 @@ function SupportBlock({ orderNumber }: { orderNumber: string }) {
             {ACCOUNT_COPY.supportTitle}
           </p>
           <p className="mt-1 text-sm font-light text-foreground-secondary">
-            WhatsApp or email with your order number.
+            Email us with your order number.
           </p>
         </div>
       </div>
       <div className="flex flex-wrap gap-2">
-        <Button asChild variant="secondary" className="min-h-11 rounded-full">
-          <a
-            href={FOOTER_CONTACT.whatsappHref}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            {ACCOUNT_COPY.contactSupport}
-          </a>
-        </Button>
         <Button asChild variant="text" className="min-h-11">
           <a href={mailtoHref(FOOTER_CONTACT.email, orderNumber)}>
             Email support

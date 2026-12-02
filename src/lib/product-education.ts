@@ -750,7 +750,7 @@ export function getProductEducation(product: ProductPageData): ProductEducation 
         },
         {
           title: "Need help choosing?",
-          body: "Reach syncpk@gmail.com or WhatsApp +92 327 7560880 during published support hours.",
+          body: "Reach Scynpk@gmail.com for product guidance.",
         },
       ],
     },

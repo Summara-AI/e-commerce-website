@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Breadcrumb } from "@/components/common/Breadcrumb";
+import { WhatsAppLink } from "@/components/common/WhatsAppLink";
 import { SectionHeading } from "@/components/common/SectionHeading";
 import { ContactForm } from "@/components/pages/ContactForm";
 import { Container } from "@/components/layout/Container";
@@ -12,7 +13,7 @@ import { mailtoHref } from "@/lib/email";
  * Contact page — form + verified business information.
  */
 export function ContactPageView() {
-  const { business, faqShortcut, supportCta } = CONTACT_PAGE;
+  const { business, faqShortcut } = CONTACT_PAGE;
 
   return (
     <Section
@@ -47,47 +48,17 @@ export function ContactPageView() {
               <dl className="mt-6 space-y-5 text-sm">
                 <div>
                   <dt className="font-medium text-foreground">Email</dt>
-                  <dd className="mt-1">
+                  <dd className="mt-1 flex items-center gap-2">
                     <a
                       href={mailtoHref(business.email)}
                       className="text-foreground-secondary transition-colors hover:text-power-pink"
                     >
                       {business.email}
                     </a>
+                    <WhatsAppLink message="Hi SCYN, I need help choosing a product." />
                   </dd>
-                </div>
-                <div>
-                  <dt className="font-medium text-foreground">Phone</dt>
-                  <dd className="mt-1">
-                    <a
-                      href={business.phoneHref}
-                      className="text-foreground-secondary transition-colors hover:text-power-pink"
-                    >
-                      {business.phone}
-                    </a>
-                  </dd>
-                </div>
-                <div>
-                  <dt className="font-medium text-foreground">Location</dt>
-                  <dd className="mt-1 text-foreground-secondary">{business.address}</dd>
-                </div>
-                <div>
-                  <dt className="font-medium text-foreground">Business hours</dt>
-                  <dd className="mt-1 text-foreground-secondary">{business.hours}</dd>
                 </div>
               </dl>
-            </div>
-
-            <div className="rounded-card bg-pearl px-5 py-6">
-              <h3 className="font-display text-lg font-light text-foreground">
-                {supportCta.title}
-              </h3>
-              <p className="mt-2 text-sm text-foreground-secondary">{supportCta.description}</p>
-              <Button asChild className="mt-4">
-                <a href={supportCta.href} target="_blank" rel="noopener noreferrer">
-                  {supportCta.label}
-                </a>
-              </Button>
             </div>
 
             <div>

@@ -39,6 +39,7 @@ export { ConfirmModal } from "./ConfirmModal";
 export { Reveal } from "./Reveal";
 export { EditorialMedia } from "./EditorialMedia";
 export { PolicyLayout } from "./PolicyLayout";
+export { WhatsAppLink } from "./WhatsAppLink";
 
 /** Tag alias — same visual language as Badge */
 export { Badge as Tag } from "@/components/ui/badge";

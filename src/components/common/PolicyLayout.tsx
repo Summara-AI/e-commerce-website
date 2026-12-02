@@ -86,17 +86,11 @@ export function PolicyLayout({
               className="transition-colors hover:text-power-pink"
             >
               {FOOTER_CONTACT.email}
-            </a>{" "}
-            · {FOOTER_CONTACT.phone}
+            </a>
           </p>
-          <div className="mt-5 flex flex-col gap-3 tablet:flex-row">
+          <div className="mt-5">
             <Button asChild>
               <Link href="/pages/contact">Contact support</Link>
-            </Button>
-            <Button asChild variant="secondary">
-              <a href={FOOTER_CONTACT.whatsappHref} target="_blank" rel="noopener noreferrer">
-                WhatsApp
-              </a>
             </Button>
           </div>
         </aside>

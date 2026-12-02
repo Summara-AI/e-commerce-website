@@ -30,7 +30,7 @@ export const TRACK_ORDER_PAGE = {
   },
   help: {
     title: "Need help instead?",
-    description: "Our team can look up your order during support hours.",
+    description: "Our team can look up your order.",
     contactLabel: "Contact support",
     contactHref: "/pages/contact",
     faqLabel: "Order FAQ",

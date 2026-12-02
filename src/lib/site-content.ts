@@ -69,7 +69,7 @@ export const TRUST_ITEMS: TrustItem[] = [
   {
     id: "support",
     title: "Skincare Support",
-    description: "WhatsApp & email guidance when you need it",
+    description: "Email guidance when you need it",
     icon: "headphones",
   },
   {

@@ -2,12 +2,11 @@
 
 import Link from "next/link";
 import { useId, useState } from "react";
-import { Heart, MessageCircle, Minus, Plus, ShoppingBag } from "lucide-react";
+import { Heart, Minus, Plus, ShoppingBag } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ButtonGroup } from "@/components/common/ButtonGroup";
 import { PDP_PURCHASE } from "@/content/pdp";
 import { DeliveryAssurance } from "@/components/commerce/DeliveryAssurance";
-import { SITE_SETTINGS } from "@/data/settings";
 import type { ProductOption, ProductPageData, ProductVariant } from "@/lib/products";
 import { useCart } from "@/components/cart/cart-context";
 import { toast } from "@/lib/toast";
@@ -236,16 +235,6 @@ export function ProductPurchase({
           {wishlisted ? PDP_PURCHASE.wishlistSaved : PDP_PURCHASE.wishlistAdd}
         </Button>
       </ButtonGroup>
-
-      <a
-        href={`${SITE_SETTINGS.whatsappHref}?text=${encodeURIComponent(`Hi, I’d like to know more about ${product.title}`)}`}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-button border border-border-subtle bg-canvas px-5 text-sm font-medium text-foreground transition-colors hover:border-soft-pink/60 hover:bg-blush focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-border-focus"
-      >
-        <MessageCircle className="h-4 w-4 text-power-pink" strokeWidth={1.5} aria-hidden="true" />
-        Ask about this product
-      </a>
 
       <DeliveryAssurance />
 

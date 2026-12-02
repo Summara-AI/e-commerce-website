@@ -54,7 +54,7 @@ export const DELIVERY_OPTIONS: DeliveryOption[] = [
     description: "Careful nationwide dispatch with calm tracking updates.",
     priceLabel: "Rs.250",
     priceAmount: 250,
-    eta: "3–5 business days",
+    eta: "",
   },
   {
     id: "express",
@@ -62,7 +62,7 @@ export const DELIVERY_OPTIONS: DeliveryOption[] = [
     description: "Priority packing for major cities when available.",
     priceLabel: "Rs.550",
     priceAmount: 550,
-    eta: "1–2 business days",
+    eta: "",
     badge: "Faster",
   },
   {
@@ -71,7 +71,7 @@ export const DELIVERY_OPTIONS: DeliveryOption[] = [
     description: "Complimentary standard shipping when your bag qualifies.",
     priceLabel: "Free",
     priceAmount: 0,
-    eta: "3–5 business days",
+    eta: "",
     badge: "Over threshold",
   },
 ];
@@ -130,9 +130,8 @@ export const THANK_YOU_COPY = {
   eyebrow: "Order confirmed",
   title: "Thank you for your order",
   support:
-    "A confirmation email is on its way. We’ll share tracking as soon as your parcel leaves our studio.",
+    "A confirmation email is on its way. You can follow your order from the Track Order page.",
   orderLabel: "Order number",
-  etaLabel: "Estimated delivery",
   trackCta: "Track Order",
   trackHref: "/pages/track-order",
   continueCta: "Continue Shopping",

@@ -33,20 +33,10 @@ export function MaintenancePageView() {
           <p className="mt-4 max-w-md text-base leading-relaxed text-foreground-secondary">
             {MAINTENANCE_PAGE.description}
           </p>
-          <p className="mt-6 text-sm text-foreground-muted">{MAINTENANCE_PAGE.hoursNote}</p>
-          <div className="mt-8 flex flex-col items-center gap-3 tablet:flex-row">
+          <div className="mt-8">
             <Button asChild>
               <a href={mailtoHref(MAINTENANCE_PAGE.email)}>
                 {MAINTENANCE_PAGE.email}
-              </a>
-            </Button>
-            <Button asChild variant="secondary">
-              <a
-                href={MAINTENANCE_PAGE.whatsappHref}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                {MAINTENANCE_PAGE.whatsappLabel}
               </a>
             </Button>
           </div>

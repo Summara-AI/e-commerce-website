@@ -1,11 +1,10 @@
 /**
  * Local account scaffold until Shopify Customer Accounts connect.
- * Line items use catalogue products/prices only. Address uses published Lahore contact location.
+ * Line items use catalogue products/prices only. No customer contact details are seeded.
  */
 
 import { formatPkr } from "@/lib/catalog";
 import { ALL_PRODUCTS } from "@/lib/collections";
-import { FOOTER_CONTACT } from "@/lib/site-content";
 import type {
   CustomerAddress,
   CustomerOrder,
@@ -36,12 +35,12 @@ const lahoreAddress = (id: string, isDefault: boolean): CustomerAddress => ({
   id,
   firstName: "Ayesha",
   lastName: "Khan",
-  address1: FOOTER_CONTACT.address,
-  city: "Lahore",
-  province: "Punjab",
-  zip: "54792",
-  country: "Pakistan",
-  phone: FOOTER_CONTACT.phone,
+  address1: "",
+  city: "",
+  province: "",
+  zip: "",
+  country: "",
+  phone: "",
   isDefault,
 });
 
@@ -130,7 +129,7 @@ export function getScaffoldOrders(): CustomerOrder[] {
         {
           id: "packed",
           label: "Packed",
-          description: "Prepared at our Lahore studio.",
+          description: "Prepared for dispatch.",
           at: "2026-06-03T09:00:00.000Z",
           complete: true,
         },
@@ -209,7 +208,7 @@ export function getScaffoldOrders(): CustomerOrder[] {
         {
           id: "packed",
           label: "Packed",
-          description: "Prepared at our Lahore studio.",
+          description: "Prepared for dispatch.",
           at: "2026-07-11T11:00:00.000Z",
           complete: true,
         },
@@ -230,7 +229,7 @@ export function getScaffoldOrders(): CustomerOrder[] {
         {
           id: "delivered",
           label: "Delivered",
-          description: "Estimated arrival soon.",
+          description: "Order confirmed.",
           complete: false,
         },
       ],

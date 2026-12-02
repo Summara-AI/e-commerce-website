@@ -14,19 +14,20 @@ export const SITE_SETTINGS = {
     "SCYN — 100% authentic Korean skincare for Pakistan. Verified products, thoughtfully curated routines, and a calmer way to shop K-beauty.",
   /** Raster 1200×630 social card built from the official SCYN complete lockup */
   defaultOgImage: "/og-default.png",
-  email: "syncpk@gmail.com",
-  phone: "+92 327 7560880",
-  phoneHref: "tel:+923277560880",
-  whatsappHref: "https://wa.me/923277560880",
+  email: "Scynpk@gmail.com",
+  phone: "",
+  phoneHref: "",
+  /** Icon-only WhatsApp link — the number is never rendered as text. */
+  whatsappHref: "https://wa.me/923254294758",
   address: {
-    street: "Sector N, DHA Phase 6",
-    city: "Lahore",
-    region: "Punjab",
+    street: "",
+    city: "",
+    region: "",
     postalCode: "",
     country: "PK",
-    formatted: "Sector N, DHA Phase 6, Lahore, Pakistan",
+    formatted: "",
   },
-  hours: "Mon–Sat 9:00 AM – 10:00 PM · Sun 10:00 AM – 6:00 PM",
+  hours: "",
   /** Replace with official brand profile URLs before launch */
   sameAs: [] as string[],
 } as const;
