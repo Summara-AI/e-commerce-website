@@ -42,7 +42,7 @@ export function SectionHeading({
         className={cn(
           "font-display font-light italic tracking-[-0.015em] text-foreground",
           size === "large" ? "text-h1" : "text-h2",
-          eyebrow ? "mt-3.5 tablet:mt-4" : undefined,
+          eyebrow ? "mt-6 tablet:mt-8" : undefined,
         )}
       >
         {title}
@@ -50,7 +50,7 @@ export function SectionHeading({
       {description ? (
         <p
           className={cn(
-            "mt-5 max-w-[36rem] font-sans text-sm font-light leading-[1.75] text-foreground-secondary tablet:mt-6 tablet:text-base",
+            "mt-8 max-w-[36rem] font-sans text-sm font-light leading-[1.75] text-foreground-secondary tablet:mt-10 tablet:text-base",
             align === "center" && "mx-auto",
           )}
         >

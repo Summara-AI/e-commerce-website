@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { Breadcrumb } from "@/components/common/Breadcrumb";
 import { CtaBlock } from "@/components/common/CtaBlock";
-import { EditorialMedia } from "@/components/common/EditorialMedia";
 import { SectionHeading } from "@/components/common/SectionHeading";
 import { Button } from "@/components/ui/button";
 import { Container } from "@/components/layout/Container";
@@ -20,16 +19,17 @@ export function AuthenticityPageView() {
               { label: "Our Story", href: "/pages/our-story" },
               { label: "Authenticity" },
             ]}
-            className="mb-8"
+            className="mb-8 flex justify-center"
           />
           <SectionHeading
             id="auth-heading"
             as="h1"
+            align="center"
             eyebrow={AUTHENTICITY_PAGE.eyebrow}
             title={AUTHENTICITY_PAGE.title}
             description={AUTHENTICITY_PAGE.description}
           />
-          <p className="mt-6 max-w-2xl font-display text-xl font-light italic text-foreground">
+          <p className="mx-auto mt-6 max-w-2xl text-center font-display text-xl font-light italic text-foreground">
             {AUTHENTICITY_PAGE.heroLead}
           </p>
         </Container>
@@ -37,32 +37,25 @@ export function AuthenticityPageView() {
 
       <Section spacing="lux" className="bg-blush" aria-labelledby="auth-pillars-heading">
         <Container width="content">
-          <div className="grid items-start gap-10 laptop:grid-cols-2 laptop:gap-16">
-            <div>
-              <SectionHeading
-                id="auth-pillars-heading"
-                eyebrow="How we protect you"
-                title="Verification at every calm step"
-              />
-              <ul className="mt-10 space-y-8">
-                {pillars.map((pillar) => (
-                  <li key={pillar.id} className="border-t border-border-subtle pt-6">
-                    <h3 className="font-display text-lg font-light text-foreground">
-                      {pillar.title}
-                    </h3>
-                    <p className="mt-2 text-sm leading-relaxed text-foreground-secondary">
-                      {pillar.body}
-                    </p>
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <EditorialMedia
-              spec="authenticity-editorial"
-              label="Authenticity editorial — sealed product still life, asset pending"
-              aspect="4/5"
-              className="laptop:sticky laptop:top-28"
+          <div className="mx-auto max-w-3xl text-center">
+            <SectionHeading
+              id="auth-pillars-heading"
+              align="center"
+              eyebrow="How we protect you"
+              title="Verification at every calm step"
             />
+            <ul className="mt-10 space-y-8">
+              {pillars.map((pillar) => (
+                <li key={pillar.id} className="border-t border-border-subtle pt-6">
+                  <h3 className="font-display text-lg font-light text-foreground">
+                    {pillar.title}
+                  </h3>
+                  <p className="mx-auto mt-2 max-w-2xl text-sm leading-relaxed text-foreground-secondary">
+                    {pillar.body}
+                  </p>
+                </li>
+              ))}
+            </ul>
           </div>
         </Container>
       </Section>
@@ -71,13 +64,14 @@ export function AuthenticityPageView() {
         <Container width="content">
           <SectionHeading
             id="auth-science-heading"
+            align="center"
             eyebrow={science.eyebrow}
             title={science.title}
             description={science.lead}
           />
-          <ul className="mt-10 grid gap-8 tablet:grid-cols-3">
+          <ul className="mx-auto mt-10 grid max-w-4xl gap-8 tablet:grid-cols-3">
             {science.points.map((point) => (
-              <li key={point.id}>
+              <li key={point.id} className="text-center">
                 <h3 className="font-display text-lg font-light text-foreground">{point.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-foreground-secondary">
                   {point.description}
@@ -85,9 +79,11 @@ export function AuthenticityPageView() {
               </li>
             ))}
           </ul>
-          <Button asChild variant="text" className="mt-8 px-0">
-            <Link href="/pages/real-vs-fake">Learn how to spot fakes</Link>
-          </Button>
+          <div className="mt-8 flex justify-center">
+            <Button asChild variant="text" className="px-0">
+              <Link href="/pages/real-vs-fake">Learn how to spot fakes</Link>
+            </Button>
+          </div>
         </Container>
       </Section>
 

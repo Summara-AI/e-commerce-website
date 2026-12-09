@@ -18,10 +18,12 @@ type SectionProps = {
   reveal?: boolean;
 };
 
+// Section gaps are split: the previous section closes with this bottom padding
+// and the next section opens with the matching top padding in globals.css.
 const bottomPadding = {
-  tight: "pb-16 tablet:pb-20 desktop:pb-24",
-  default: "pb-16 tablet:pb-20 desktop:pb-24",
-  lux: "pb-16 tablet:pb-20 desktop:pb-24",
+  tight: "pb-8 tablet:pb-10 desktop:pb-12",
+  default: "pb-8 tablet:pb-10 desktop:pb-12",
+  lux: "pb-8 tablet:pb-10 desktop:pb-12",
 } as const;
 
 const topPadding = {

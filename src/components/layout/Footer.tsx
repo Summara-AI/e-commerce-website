@@ -70,7 +70,7 @@ export function Footer({ className }: { className?: string }) {
                 >
                   {FOOTER_CONTACT.email}
                 </a>
-                <WhatsAppLink className="h-8 w-8" iconSize={16} />
+                <WhatsAppLink iconSize={32} />
               </div>
             </div>
             <ul className="flex flex-wrap gap-x-6 gap-y-2">

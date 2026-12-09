@@ -21,7 +21,7 @@ export function HomeHero({ className }: { className?: string }) {
     <section
       aria-labelledby="home-hero-heading"
       className={cn(
-        "relative isolate flex min-h-[calc(100svh-var(--announcement-height)-var(--header-height-sticky))] max-h-[760px] flex-col justify-center overflow-hidden lux-atmosphere pb-16 tablet:pb-20 desktop:pb-24",
+        "relative isolate flex min-h-[calc(100svh-var(--announcement-height)-var(--header-height-sticky))] max-h-[760px] flex-col justify-center overflow-hidden lux-atmosphere pb-8 tablet:pb-10 desktop:pb-12",
         "bg-[linear-gradient(140deg,var(--color-canvas)_0%,var(--color-blush)_45%,var(--color-pearl)_100%)]",
         className,
       )}

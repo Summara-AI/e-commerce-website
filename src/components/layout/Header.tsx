@@ -92,21 +92,21 @@ export function Header({
               controlsId="mobile-nav"
               className="laptop:hidden"
             />
-            <Logo inverse={isTransparent} priority />
-            {/* Brand favicon mark — desktop header, immediately right of the SCYN logo */}
+            {/* Brand favicon mark — desktop header, immediately left of the SCYN wordmark */}
             <span
-              className="ml-1 hidden h-8 w-8 shrink-0 overflow-hidden rounded-[0.35rem] border border-border-subtle shadow-elev1 laptop:inline-block"
+              className="mr-1.5 hidden h-[1.875rem] w-[1.875rem] shrink-0 tablet:h-[2.125rem] tablet:w-[2.125rem] desktop:h-[2.375rem] desktop:w-[2.375rem] laptop:inline-block"
               aria-hidden="true"
             >
               <Image
                 src="/media/brand/scyn-icon-bg.png"
                 alt=""
-                width={32}
-                height={32}
+                width={38}
+                height={38}
                 priority
-                className="h-full w-full object-cover"
+                className="h-full w-full object-contain"
               />
             </span>
+            <Logo inverse={isTransparent} priority />
           </div>
 
           <TabletNav className="justify-self-center" />

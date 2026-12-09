@@ -42,7 +42,7 @@ export function CollectionFilterSidebar({
       className={cn("hidden w-56 shrink-0 laptop:block desktop:w-64", className)}
       aria-label="Product filters"
     >
-      <div className="sticky top-28 space-y-4">
+      <div className="sticky top-28 space-y-6">
         <div className="flex items-center justify-between gap-3">
           <h2 className="text-overline font-medium uppercase tracking-[0.14em] text-foreground">
             Filters

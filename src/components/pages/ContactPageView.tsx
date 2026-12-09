@@ -55,7 +55,10 @@ export function ContactPageView() {
                     >
                       {business.email}
                     </a>
-                    <WhatsAppLink message="Hi SCYN, I need help choosing a product." />
+                    <WhatsAppLink
+                      iconSize={32}
+                      message="Hi SCYN, I need help choosing a product."
+                    />
                   </dd>
                 </div>
               </dl>

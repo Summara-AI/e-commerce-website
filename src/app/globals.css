@@ -54,11 +54,24 @@ body[data-nav-open="true"] {
 }
 
 /*
- * Adjacent sections share one gap: the preceding section's bottom padding
- * (64/80/96px) supplies the whole visible space, so we drop the next top pad.
+ * Adjacent sections share one gap, split evenly: the previous section's
+ * bottom padding (32/40/48px) plus this top padding gives 64/80/96px total,
+ * with breathing room above and below section eyebrows and headings.
  */
 main section ~ section {
-  padding-top: 0 !important;
+  padding-top: 2rem !important;
+}
+
+@media (min-width: 768px) {
+  main section ~ section {
+    padding-top: 2.5rem !important;
+  }
+}
+
+@media (min-width: 1280px) {
+  main section ~ section {
+    padding-top: 3rem !important;
+  }
 }
 
 img,
