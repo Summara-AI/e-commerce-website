@@ -1,6 +1,6 @@
 /** Shared Shopify constants — no secrets */
 
-export const STOREFRONT_API_VERSION_DEFAULT = "2025-01";
+export const STOREFRONT_API_VERSION_DEFAULT = "2026-10";
 
 /** Menu handles — must match docs/shopify/MENUS.md */
 export const SHOPIFY_MENU_HANDLES = {

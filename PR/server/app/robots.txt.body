@@ -1,0 +1,22 @@
+User-Agent: *
+Allow: /
+Disallow: /account
+Disallow: /account/
+Disallow: /cart
+Disallow: /cart/
+Disallow: /checkout
+Disallow: /checkout/
+Disallow: /wishlist
+Disallow: /wishlist/
+Disallow: /search
+Disallow: /search/
+Disallow: /offline
+Disallow: /pages/maintenance
+Disallow: /pages/coming-soon
+Disallow: /pages/server-error
+Disallow: /pages/network-error
+Disallow: /pages/forbidden
+Disallow: /pages/track-order
+
+Host: https://koreanskinlab.pk
+Sitemap: https://koreanskinlab.pk/sitemap.xml

@@ -2,7 +2,13 @@
 
 import Link from "next/link";
 import { Skeleton } from "@/components/ui/skeleton";
-import { useCart, getCartUpsellBundles, getCartUpsellProducts } from "@/components/cart/cart-context";
+import {
+  resolveCartImage,
+  useCart,
+  getCartUpsellBundles,
+  getCartUpsellProducts,
+} from "@/components/cart/cart-context";
+import { MediaImage } from "@/components/common/MediaImage";
 import { CART_COPY } from "@/content/cart";
 import { cn } from "@/lib/utils";
 
@@ -45,13 +51,21 @@ export function CartUpsell({ onNavigate, className }: CartUpsellProps) {
                 href={product.href}
                 onClick={onNavigate}
                 className={cn(
-                  "aspect-[4/5] w-16 shrink-0 overflow-hidden rounded-badge border border-border-subtle",
+                  "relative aspect-[4/5] w-16 shrink-0 overflow-hidden rounded-badge border border-border-subtle",
                   "bg-[linear-gradient(160deg,var(--color-pearl),var(--color-pink-mist))]",
                   "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-border-focus",
                 )}
                 aria-label={product.title}
                 data-image-spec="cart-upsell-thumb"
-              />
+              >
+                <MediaImage
+                  src={resolveCartImage(product.handle, product.imageSrc)}
+                  alt={product.imageAlt || product.title}
+                  fill
+                  sizes="64px"
+                  className="object-contain p-1"
+                />
+              </Link>
               <div className="flex min-w-0 flex-1 flex-col justify-center">
                 <Link
                   href={product.href}
@@ -75,6 +89,7 @@ export function CartUpsell({ onNavigate, className }: CartUpsellProps) {
                       handle: product.handle,
                       title: product.title,
                       href: product.href,
+                      imageSrc: resolveCartImage(product.handle, product.imageSrc),
                       imageAlt: product.imageAlt,
                       price: product.price,
                       compareAtPrice: product.compareAtPrice,
@@ -95,7 +110,7 @@ export function CartUpsell({ onNavigate, className }: CartUpsellProps) {
                 href={bundle.href}
                 onClick={onNavigate}
                 className={cn(
-                  "aspect-[4/5] w-16 shrink-0 overflow-hidden rounded-badge border border-border-subtle",
+                  "relative aspect-[4/5] w-16 shrink-0 overflow-hidden rounded-badge border border-border-subtle",
                   "bg-[linear-gradient(145deg,var(--color-blush),var(--color-pearl))]",
                 )}
                 aria-label={bundle.title}

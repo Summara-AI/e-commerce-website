@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { ChevronDown, Heart, Search, User, ShoppingBag, X } from "lucide-react";
 import { useEffect, useId, useRef, useState } from "react";
 import { Logo } from "@/components/header/Logo";
+import { SITE_SETTINGS } from "@/data/settings";
 import { useBodyLock } from "@/hooks/use-body-lock";
 import { useFocusTrap } from "@/hooks/use-focus-trap";
 import {
@@ -269,7 +270,7 @@ export function MobileNav({
         {/* Thumb-zone sticky actions */}
         <div className="grid grid-cols-3 gap-2 border-t border-border-subtle bg-surface-soft p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
           <Link
-            href="/account/login"
+            href={SITE_SETTINGS.accountUrl}
             onClick={onClose}
             className="inline-flex min-h-12 flex-col items-center justify-center gap-1 rounded-sm text-caption font-medium text-foreground-secondary hover:bg-surface hover:text-foreground"
           >

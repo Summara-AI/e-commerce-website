@@ -1,0 +1,1 @@
+"use strict";exports.id=4122,exports.ids=[4122],exports.modules={64122:(t,r,e)=>{e.r(r),e.d(r,{ProductRelated:()=>s});let s=(0,e(68570).createProxy)(String.raw`C:\Users\Administrator\Desktop\korean-skin-brand\src\components\product\ProductRelated.tsx#ProductRelated`)}};

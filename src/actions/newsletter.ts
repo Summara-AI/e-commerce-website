@@ -1,4 +1,4 @@
-"use server";
+﻿"use server";
 
 import { subscribeNewsletter } from "@/lib/newsletter/subscribe";
 import type {
@@ -9,17 +9,17 @@ import type {
 export type NewsletterSignupActionInput = {
   email: string;
   source?: NewsletterSource;
-  /** Marketing consent — required for Shopify Customers / Email / Klaviyo */
+  /** Marketing consent â€” required for Shopify Customers / Email / Klaviyo */
   acceptsMarketing?: boolean;
   consentUpdatedAt?: string;
   tags?: string[];
 };
 
 /**
- * Newsletter server action — reusable Shopify forms API.
+ * Newsletter server action â€” reusable Shopify forms API.
  *
  * UI calls this (or useNewsletterForm). Provider/endpoint swap:
- *   NEWSLETTER_PROVIDER=local|shopify_customers|shopify_email|klaviyo
+ *   NEWSLETTER_PROVIDER=local|shopify_email|klaviyo
  *   + provider-specific endpoint env vars.
  */
 export async function newsletterSignupAction(
@@ -33,3 +33,4 @@ export async function newsletterSignupAction(
     tags: input.tags,
   });
 }
+

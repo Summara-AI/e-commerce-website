@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { Minus, Plus, Trash2 } from "lucide-react";
 import { Skeleton } from "@/components/ui/skeleton";
-import type { CartLine } from "@/components/cart/cart-context";
+import { MediaImage } from "@/components/common/MediaImage";
+import { resolveCartImage, type CartLine } from "@/components/cart/cart-context";
 import { CART_COPY } from "@/content/cart";
 import { cn } from "@/lib/utils";
 
@@ -42,7 +43,15 @@ export function CartLineItem({
         )}
         aria-label={line.title}
         data-image-spec="cart-line-thumb"
-      />
+      >
+        <MediaImage
+          src={resolveCartImage(line.handle, line.imageSrc)}
+          alt={line.imageAlt || line.title}
+          fill
+          sizes="(max-width: 768px) 84px, 96px"
+          className="object-contain p-1"
+        />
+      </Link>
 
       <div className="flex min-w-0 flex-1 flex-col">
         <div className="flex items-start justify-between gap-4">

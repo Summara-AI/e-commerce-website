@@ -14,6 +14,8 @@ export const SITE_SETTINGS = {
     "SCYN — 100% authentic Korean skincare for Pakistan. Verified products, thoughtfully curated routines, and a calmer way to shop K-beauty.",
   /** Raster 1200×630 social card built from the official SCYN complete lockup */
   defaultOgImage: "/og-default.png",
+  /** Shopify hosted account area — custom /account/* pages are not linked. */
+  accountUrl: process.env.SHOPIFY_ACCOUNT_URL || "https://koreanskinlab.pk/account",
   email: "Scynpk@gmail.com",
   phone: "",
   phoneHref: "",

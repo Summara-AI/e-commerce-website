@@ -33,7 +33,8 @@ function SummarySkeleton({ className }: { className?: string }) {
 }
 
 export function CartSummary({ onContinue, className, mode = "full" }: CartSummaryProps) {
-  const { subtotal, savings, compareAtSubtotal, isHydrated, itemCount } = useCart();
+  const { subtotal, savings, compareAtSubtotal, isHydrated, itemCount, checkoutUrl } =
+    useCart();
 
   if (!isHydrated) return <SummarySkeleton className={className} />;
 
@@ -122,9 +123,18 @@ export function CartSummary({ onContinue, className, mode = "full" }: CartSummar
         /* Actions */
         <div className="flex flex-col gap-3">
           <Button asChild size="lg" className="h-[58px] w-full">
-            <Link href="/checkout" onClick={onContinue}>
+            <a
+              href={checkoutUrl ?? "#"}
+              onClick={(event) => {
+                if (!checkoutUrl) {
+                  event.preventDefault();
+                  return;
+                }
+                onContinue();
+              }}
+            >
               {CART_COPY.checkout}
-            </Link>
+            </a>
           </Button>
 
           <Button asChild variant="outline" size="lg" className="h-14 w-full bg-canvas/80">
