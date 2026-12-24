@@ -33,6 +33,7 @@ export function ProductFrequentlyBoughtTogether({ fbt, className }: ProductFbtPr
           handle: product.handle,
           title: product.title,
           href: product.href,
+          imageSrc: product.imageSrc,
           imageAlt: product.imageAlt,
           price: product.price,
           compareAtPrice: product.compareAtPrice,

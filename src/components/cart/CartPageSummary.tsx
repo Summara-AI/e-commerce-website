@@ -29,8 +29,15 @@ export function CartPageSummary({
   onDiscountChange,
   className,
 }: CartPageSummaryProps) {
-  const { subtotal, savings, compareAtSubtotal, isHydrated, itemCount, lines } =
-    useCart();
+  const {
+    subtotal,
+    savings,
+    compareAtSubtotal,
+    isHydrated,
+    itemCount,
+    lines,
+    checkoutUrl,
+  } = useCart();
 
   const subtotalAmount = lines.reduce(
     (sum, l) => sum + l.price.amount * l.quantity,
@@ -142,7 +149,14 @@ export function CartPageSummary({
 
       <div className="mt-6 flex flex-col gap-2">
         <Button asChild size="lg" className="w-full rounded-full">
-          <Link href="/checkout">{CART_PAGE_COPY.checkout}</Link>
+          <a
+            href={checkoutUrl ?? "#"}
+            onClick={(event) => {
+              if (!checkoutUrl) event.preventDefault();
+            }}
+          >
+            {CART_PAGE_COPY.checkout}
+          </a>
         </Button>
         <Button asChild variant="text" className="w-full justify-center">
           <Link href="/collections/all">{CART_PAGE_COPY.continueShopping}</Link>

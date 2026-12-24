@@ -1,0 +1,23 @@
+{
+  "components\\cart\\CartPageView.tsx -> @/components/cart/CartRecommendations": {
+    "id": 10322,
+    "files": [
+      "static/chunks/5878-2e7237c8e46add1b.js",
+      "static/chunks/995-df94245ae2eb635a.js",
+      "static/chunks/2310-5a529e6c591bf973.js",
+      "static/chunks/322.ca306d9d13ab44d9.js"
+    ]
+  },
+  "components\\layout\\SiteShell.tsx -> @/components/ugc/FloatingUgcWidget": {
+    "id": 11193,
+    "files": [
+      "static/chunks/1193.16a7abc6785b2861.js"
+    ]
+  },
+  "components\\providers\\Providers.tsx -> sonner": {
+    "id": 14438,
+    "files": [
+      "static/chunks/4438-cf081b17842baba6.js"
+    ]
+  }
+}

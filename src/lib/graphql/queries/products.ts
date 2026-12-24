@@ -1,4 +1,19 @@
-/** Product query module — architecture placeholders */
+/** Product query module — cart uses VARIANT_ID_BY_HANDLE; other queries remain placeholders. */
+
+export const VARIANT_ID_BY_HANDLE = /* GraphQL */ `
+  query VariantIdByHandle($handle: String!) {
+    product(handle: $handle) {
+      handle
+      variants(first: 5) {
+        nodes {
+          id
+          title
+          availableForSale
+        }
+      }
+    }
+  }
+`;
 
 export const PRODUCT_BY_HANDLE = /* GraphQL */ `
   # query ProductByHandle($handle: String!) {

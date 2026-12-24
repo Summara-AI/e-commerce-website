@@ -394,7 +394,9 @@ export const FEATURED_BUNDLES: CatalogBundle[] = [
     price: formatPkr(21000),
     compareAtPrice: formatPkr(23400),
     availableForSale: true,
-    imageAlt: "K-Beauty Starter Kit flat-lay — asset pending",
+    imageAlt: "K-Beauty Starter Kit flat-lay",
+    imageSrc: "/media/products/K-Beauty Starter Kit.png",
+    imageGallery: ["/media/products/K-Beauty Starter Kit.png"],
   },
   {
     id: "am-trio",
@@ -423,6 +425,8 @@ export const FEATURED_BUNDLES: CatalogBundle[] = [
     price: formatPkr(18000),
     compareAtPrice: formatPkr(20200),
     availableForSale: true,
-    imageAlt: "K-Glow AM Trio flat-lay — asset pending",
+    imageAlt: "K-Glow AM Trio flat-lay",
+    imageSrc: "/media/products/K-Glow AM Trio.png",
+    imageGallery: ["/media/products/K-Glow AM Trio.png"],
   },
 ];

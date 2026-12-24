@@ -1,5 +1,19 @@
 /** @type {import('next').NextConfig} */
+const storeDomain = (
+  process.env.SHOPIFY_STORE_DOMAIN || "koreanskinlab.pk"
+).replace(/^https?:\/\//, "").replace(/\/$/, "");
+const accountUrl = process.env.SHOPIFY_ACCOUNT_URL || `https://${storeDomain}/account`;
+const storefrontCartEnabled =
+  process.env.SHOPIFY_STOREFRONT_ENABLED === "true" &&
+  Boolean(process.env.SHOPIFY_STORE_DOMAIN) &&
+  Boolean(process.env.SHOPIFY_STOREFRONT_ACCESS_TOKEN);
+
 const nextConfig = {
+  /** Exposed to client and server without exposing the Storefront token. */
+  env: {
+    SHOPIFY_ACCOUNT_URL: accountUrl,
+    NEXT_PUBLIC_SHOPIFY_CART_ENABLED: String(storefrontCartEnabled),
+  },
   reactStrictMode: true,
   poweredByHeader: false,
   async headers() {
@@ -32,7 +46,7 @@ const nextConfig = {
       {
         protocol: "https",
         hostname: "cdn.shopify.com",
-        pathname: "/s/files/**",
+        pathname: "/**",
       },
       {
         protocol: "https",

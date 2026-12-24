@@ -1,0 +1,1 @@
+"use strict";exports.id=3106,exports.ids=[3106],exports.modules={3106:(t,r,e)=>{e.r(r),e.d(r,{ProductFrequentlyBoughtTogether:()=>o});let o=(0,e(68570).createProxy)(String.raw`C:\Users\Administrator\Desktop\korean-skin-brand\src\components\product\ProductFrequentlyBoughtTogether.tsx#ProductFrequentlyBoughtTogether`)}};

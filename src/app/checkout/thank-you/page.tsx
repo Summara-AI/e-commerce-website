@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ThankYouView } from "@/components/checkout/ThankYouView";
+import { ShopifyCheckoutRedirect } from "@/components/checkout/ShopifyCheckoutRedirect";
 
 export const metadata: Metadata = {
   title: "Thank you",
@@ -8,5 +8,5 @@ export const metadata: Metadata = {
 };
 
 export default function CheckoutThankYouPage() {
-  return <ThankYouView />;
+  return <ShopifyCheckoutRedirect />;
 }

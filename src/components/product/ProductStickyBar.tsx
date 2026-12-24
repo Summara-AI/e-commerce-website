@@ -61,6 +61,7 @@ export function ProductStickyBar({
         handle: product.handle,
         title: product.title,
         href: product.href,
+        imageSrc: product.media[0]?.src,
         imageAlt: product.media[0]?.alt ?? product.title,
         price: variant.price,
         compareAtPrice: variant.compareAtPrice,

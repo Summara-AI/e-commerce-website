@@ -3,6 +3,7 @@
 import { MinimalChrome } from "@/components/pages/MinimalChrome";
 import { NewsletterForm } from "@/components/common/NewsletterForm";
 import { COMING_SOON_PAGE } from "@/content/utility-pages";
+import { NEWSLETTER_FORM_VISIBLE } from "@/lib/newsletter";
 import { Logo } from "@/components/header/Logo";
 
 /**
@@ -32,13 +33,15 @@ export function ComingSoonPageView() {
               {COMING_SOON_PAGE.description}
             </p>
           </div>
-          <div className="mt-10">
-            <NewsletterForm
-              variant="card"
-              heading={COMING_SOON_PAGE.newsletterHeading}
-              description={COMING_SOON_PAGE.newsletterDescription}
-            />
-          </div>
+          {NEWSLETTER_FORM_VISIBLE ? (
+            <div className="mt-10">
+              <NewsletterForm
+                variant="card"
+                heading={COMING_SOON_PAGE.newsletterHeading}
+                description={COMING_SOON_PAGE.newsletterDescription}
+              />
+            </div>
+          ) : null}
         </div>
       </div>
     </>

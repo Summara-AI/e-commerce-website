@@ -9,13 +9,11 @@ export type ShopifyConfig = {
   storeDomain: string;
   storefrontToken: string;
   apiVersion: string;
-  /** Optional Admin API — never expose to client */
-  adminTokenPresent: boolean;
   customerAccountClientId: string;
   storefrontHostname: string;
 };
 
-const DEFAULT_API_VERSION = "2025-01";
+const DEFAULT_API_VERSION = "2026-10";
 
 /**
  * Resolve config from env. Safe to call on server; do not import in Client Components
@@ -34,7 +32,6 @@ export function getShopifyConfig(): ShopifyConfig {
     storeDomain,
     storefrontToken,
     apiVersion: process.env.SHOPIFY_STOREFRONT_API_VERSION ?? DEFAULT_API_VERSION,
-    adminTokenPresent: Boolean(process.env.SHOPIFY_ADMIN_ACCESS_TOKEN),
     customerAccountClientId: process.env.SHOPIFY_CUSTOMER_ACCOUNT_CLIENT_ID ?? "",
     storefrontHostname: storeDomain || "your-store.myshopify.com",
   };

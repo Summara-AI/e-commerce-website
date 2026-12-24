@@ -7,6 +7,7 @@ import { Container } from "@/components/layout/Container";
 import { Section } from "@/components/layout/Section";
 import { useNewsletterForm } from "@/hooks/use-newsletter-form";
 import { HOME_NEWSLETTER } from "@/content/home-closing";
+import { NEWSLETTER_FORM_VISIBLE } from "@/lib/newsletter";
 import type { NewsletterSubscribeResult, NewsletterSource } from "@/lib/newsletter";
 import { cn } from "@/lib/utils";
 
@@ -80,6 +81,7 @@ export function HomeNewsletter({ className, onSubscribe }: HomeNewsletterProps) 
             {HOME_NEWSLETTER.description}
           </p>
 
+          {NEWSLETTER_FORM_VISIBLE ? (
           <AnimatePresence mode="wait">
             {form.isSuccess ? (
               <motion.div
@@ -191,6 +193,7 @@ export function HomeNewsletter({ className, onSubscribe }: HomeNewsletterProps) 
               </motion.form>
             )}
           </AnimatePresence>
+          ) : null}
         </motion.div>
       </Container>
     </Section>

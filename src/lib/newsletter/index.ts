@@ -18,6 +18,10 @@ export type {
 } from "./types";
 
 export { NEWSLETTER_COPY, NEWSLETTER_ERROR_MESSAGES, newsletterErrorMessage } from "./messages";
-export { getNewsletterConfig, getNewsletterProviderId } from "./config";
+export {
+  NEWSLETTER_FORM_VISIBLE,
+  getNewsletterConfig,
+  getNewsletterProviderId,
+} from "./config";
 export { subscribeNewsletter } from "./subscribe";
 export { getNewsletterProvider } from "./providers";

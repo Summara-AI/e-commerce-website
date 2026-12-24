@@ -1,0 +1,1 @@
+"use strict";exports.id=1530,exports.ids=[1530],exports.modules={91530:(r,s,o)=>{o.r(s),o.d(s,{ProductMobileCrossSell:()=>e});let e=(0,o(68570).createProxy)(String.raw`C:\Users\Administrator\Desktop\korean-skin-brand\src\components\product\ProductMobileCrossSell.tsx#ProductMobileCrossSell`)}};

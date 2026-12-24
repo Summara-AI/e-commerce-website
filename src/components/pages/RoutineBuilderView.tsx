@@ -54,6 +54,7 @@ export function RoutineBuilderView() {
           handle: p.handle,
           title: p.title,
           href: p.href,
+          imageSrc: p.imageSrc,
           imageAlt: p.imageAlt,
           price: p.price,
           compareAtPrice: p.compareAtPrice,

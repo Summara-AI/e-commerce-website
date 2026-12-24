@@ -2,7 +2,13 @@
 
 import Link from "next/link";
 import { Skeleton } from "@/components/ui/skeleton";
-import { useCart, getCartUpsellBundles, getCartUpsellProducts } from "@/components/cart/cart-context";
+import {
+  resolveCartImage,
+  useCart,
+  getCartUpsellBundles,
+  getCartUpsellProducts,
+} from "@/components/cart/cart-context";
+import { MediaImage } from "@/components/common/MediaImage";
 import { CART_COPY } from "@/content/cart";
 import { cn } from "@/lib/utils";
 
@@ -18,7 +24,7 @@ export function CartUpsell({ onNavigate, className }: CartUpsellProps) {
   const { lines, addItem, isHydrated } = useCart();
   const handles = lines.map((l) => l.handle);
   const products = getCartUpsellProducts(handles, 2);
-  const bundles = getCartUpsellBundles(1);
+  const bundles = getCartUpsellBundles(handles, 2);
 
   if (!isHydrated) {
     return (
@@ -45,13 +51,22 @@ export function CartUpsell({ onNavigate, className }: CartUpsellProps) {
                 href={product.href}
                 onClick={onNavigate}
                 className={cn(
-                  "aspect-[4/5] w-16 shrink-0 overflow-hidden rounded-badge border border-border-subtle",
+                  "relative aspect-[4/5] w-16 shrink-0 overflow-hidden rounded-badge border border-border-subtle",
                   "bg-[linear-gradient(160deg,var(--color-pearl),var(--color-pink-mist))]",
                   "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-border-focus",
                 )}
                 aria-label={product.title}
                 data-image-spec="cart-upsell-thumb"
-              />
+              >
+                <MediaImage
+                  src={resolveCartImage(product.handle, product.imageSrc)}
+                  alt={product.imageAlt || product.title}
+                  fill
+                  sizes="64px"
+                  unoptimized={Boolean(product.imageSrc?.startsWith("http"))}
+                  className="object-contain p-1"
+                />
+              </Link>
               <div className="flex min-w-0 flex-1 flex-col justify-center">
                 <Link
                   href={product.href}
@@ -75,6 +90,7 @@ export function CartUpsell({ onNavigate, className }: CartUpsellProps) {
                       handle: product.handle,
                       title: product.title,
                       href: product.href,
+                      imageSrc: resolveCartImage(product.handle, product.imageSrc),
                       imageAlt: product.imageAlt,
                       price: product.price,
                       compareAtPrice: product.compareAtPrice,
@@ -95,11 +111,21 @@ export function CartUpsell({ onNavigate, className }: CartUpsellProps) {
                 href={bundle.href}
                 onClick={onNavigate}
                 className={cn(
-                  "aspect-[4/5] w-16 shrink-0 overflow-hidden rounded-badge border border-border-subtle",
+                  "relative aspect-[4/5] w-16 shrink-0 overflow-hidden rounded-badge border border-border-subtle",
                   "bg-[linear-gradient(145deg,var(--color-blush),var(--color-pearl))]",
                 )}
                 aria-label={bundle.title}
-              />
+                data-image-spec="cart-upsell-thumb"
+              >
+                <MediaImage
+                  src={resolveCartImage(bundle.handle, bundle.imageSrc)}
+                  alt={bundle.imageAlt || bundle.title}
+                  fill
+                  sizes="64px"
+                  unoptimized={Boolean(bundle.imageSrc?.startsWith("http"))}
+                  className="object-contain p-1"
+                />
+              </Link>
               <div className="flex min-w-0 flex-1 flex-col justify-center">
                 <p className="text-[0.65rem] font-medium uppercase tracking-[0.12em] text-power-pink">
                   Bundle
@@ -114,6 +140,28 @@ export function CartUpsell({ onNavigate, className }: CartUpsellProps) {
                 <p className="mt-1.5 text-caption font-medium text-foreground-secondary">
                   {bundle.price.formatted}
                 </p>
+                <button
+                  type="button"
+                  className={cn(
+                    "mt-2.5 self-start text-caption font-medium text-power-pink",
+                    "link-underline underline-offset-[4px]",
+                    "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-border-focus",
+                  )}
+                  onClick={() =>
+                    addItem({
+                      handle: bundle.handle,
+                      title: bundle.title,
+                      href: bundle.href,
+                      imageSrc: resolveCartImage(bundle.handle, bundle.imageSrc),
+                      imageAlt: bundle.imageAlt,
+                      price: bundle.price,
+                      compareAtPrice: bundle.compareAtPrice,
+                      availableForSale: bundle.availableForSale,
+                    })
+                  }
+                >
+                  Quick add
+                </button>
               </div>
             </article>
           </li>

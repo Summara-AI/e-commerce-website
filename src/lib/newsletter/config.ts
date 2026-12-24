@@ -1,5 +1,8 @@
 import type { NewsletterProviderId } from "./types";
 
+/** Re-enable newsletter forms by setting this to true. */
+export const NEWSLETTER_FORM_VISIBLE = false;
+
 /**
  * Newsletter provider selection — change endpoint/provider here only.
  * UI components never import provider internals.
@@ -7,12 +10,7 @@ import type { NewsletterProviderId } from "./types";
 export function getNewsletterProviderId(): NewsletterProviderId {
   const raw = (process.env.NEWSLETTER_PROVIDER ?? "local").trim().toLowerCase();
 
-  if (
-    raw === "shopify_customers" ||
-    raw === "shopify_email" ||
-    raw === "klaviyo" ||
-    raw === "local"
-  ) {
+  if (raw === "shopify_email" || raw === "klaviyo" || raw === "local") {
     return raw;
   }
 
@@ -37,13 +35,6 @@ export function getNewsletterConfig() {
        * Replace this alone when switching to Shopify Email.
        */
       endpoint: process.env.SHOPIFY_EMAIL_SUBSCRIBE_ENDPOINT ?? "",
-    },
-    shopifyCustomers: {
-      /**
-       * Optional override for Admin GraphQL URL.
-       * Defaults to https://{SHOPIFY_STORE_DOMAIN}/admin/api/{version}/graphql.json
-       */
-      endpoint: process.env.SHOPIFY_CUSTOMERS_SUBSCRIBE_ENDPOINT ?? "",
     },
   };
 }

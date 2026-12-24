@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { Heart, Minus, Plus, Trash2 } from "lucide-react";
 import { motion, useReducedMotion } from "framer-motion";
-import type { CartLine } from "@/components/cart/cart-context";
+import { resolveCartImage, type CartLine } from "@/components/cart/cart-context";
+import { MediaImage } from "@/components/common/MediaImage";
 import { useAccountOptional } from "@/components/account/account-context";
 import { Skeleton } from "@/components/ui/skeleton";
 import { CART_PAGE_COPY } from "@/content/cart-page";
@@ -33,6 +34,7 @@ export function CartPageLineItem({
   const account = useAccountOptional();
   const wishlisted = account?.isWishlisted(line.handle) ?? false;
   const lineTotal = line.price.amount * line.quantity;
+  const imageSrc = resolveCartImage(line.handle, line.imageSrc);
   const inStock = line.availableForSale;
 
   const toggleWishlist = () => {
@@ -76,7 +78,17 @@ export function CartPageLineItem({
         aria-label={line.title}
         data-image-spec="cart-page-line-thumb"
         data-image-priority={priority ? "true" : undefined}
-      />
+      >
+        <MediaImage
+          src={imageSrc}
+          alt={line.imageAlt || line.title}
+          fill
+          priority={priority}
+          sizes="(max-width: 768px) 120px, 160px"
+          unoptimized={Boolean(imageSrc?.startsWith("http"))}
+          className="object-contain p-2"
+        />
+      </Link>
 
       <div className="min-w-0 laptop:pr-6">
         <div className="flex flex-wrap items-start justify-between gap-x-4 gap-y-1">

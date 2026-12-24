@@ -3,11 +3,7 @@
  * Swap providers via NEWSLETTER_PROVIDER without touching UI components.
  */
 
-export type NewsletterProviderId =
-  | "local"
-  | "shopify_customers"
-  | "shopify_email"
-  | "klaviyo";
+export type NewsletterProviderId = "local" | "shopify_email" | "klaviyo";
 
 export type NewsletterErrorCode =
   | "INVALID_EMAIL"
