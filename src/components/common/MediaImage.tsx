@@ -9,6 +9,8 @@ type MediaImageProps = {
   height?: number;
   sizes?: string;
   priority?: boolean;
+  /** Load remote CDN images directly instead of through the Next image optimizer. */
+  unoptimized?: boolean;
   className?: string;
   aspectClassName?: string;
   /** IMAGE SPEC name for production assets */
@@ -29,6 +31,7 @@ export function MediaImage({
   height,
   sizes = "(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw",
   priority = false,
+  unoptimized = false,
   className,
   aspectClassName,
   spec,
@@ -86,6 +89,7 @@ export function MediaImage({
         sizes={sizes}
         priority={priority}
         loading={priority ? "eager" : "lazy"}
+        unoptimized={unoptimized}
         className={cn("object-cover media-fade-in", className)}
         data-image-spec={spec}
         {...blurProps}
@@ -102,6 +106,7 @@ export function MediaImage({
       sizes={sizes}
       priority={priority}
       loading={priority ? "eager" : "lazy"}
+      unoptimized={unoptimized}
       className={cn("h-auto w-full object-cover media-fade-in", className)}
       data-image-spec={spec}
       {...blurProps}

@@ -34,6 +34,7 @@ export function CartPageLineItem({
   const account = useAccountOptional();
   const wishlisted = account?.isWishlisted(line.handle) ?? false;
   const lineTotal = line.price.amount * line.quantity;
+  const imageSrc = resolveCartImage(line.handle, line.imageSrc);
   const inStock = line.availableForSale;
 
   const toggleWishlist = () => {
@@ -79,11 +80,12 @@ export function CartPageLineItem({
         data-image-priority={priority ? "true" : undefined}
       >
         <MediaImage
-          src={resolveCartImage(line.handle, line.imageSrc)}
+          src={imageSrc}
           alt={line.imageAlt || line.title}
           fill
           priority={priority}
           sizes="(max-width: 768px) 120px, 160px"
+          unoptimized={Boolean(imageSrc?.startsWith("http"))}
           className="object-contain p-2"
         />
       </Link>

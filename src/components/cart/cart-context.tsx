@@ -480,6 +480,8 @@ export function getCartUpsellProducts(cartHandles: string[], limit = 3): Catalog
   ).slice(0, limit);
 }
 
-export function getCartUpsellBundles(limit = 1) {
-  return FEATURED_BUNDLES.slice(0, limit);
+export function getCartUpsellBundles(cartHandles: string[] = [], limit = 2) {
+  return FEATURED_BUNDLES.filter(
+    (bundle) => bundle.availableForSale && !cartHandles.includes(bundle.handle),
+  ).slice(0, limit);
 }

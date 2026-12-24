@@ -22,6 +22,7 @@ export function CartLineItem({
   busy,
 }: CartLineItemProps) {
   const lineTotal = line.price.amount * line.quantity;
+  const imageSrc = resolveCartImage(line.handle, line.imageSrc);
 
   return (
     <article
@@ -45,10 +46,11 @@ export function CartLineItem({
         data-image-spec="cart-line-thumb"
       >
         <MediaImage
-          src={resolveCartImage(line.handle, line.imageSrc)}
+          src={imageSrc}
           alt={line.imageAlt || line.title}
           fill
           sizes="(max-width: 768px) 84px, 96px"
+          unoptimized={Boolean(imageSrc?.startsWith("http"))}
           className="object-contain p-1"
         />
       </Link>
